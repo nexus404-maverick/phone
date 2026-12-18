@@ -40,7 +40,7 @@ try {
     $msiPath = Join-Path $work 'rustdesk.msi'
     # Prefer latest stable; fallback to known good version
     $urls = @(
-      'https://github.com/rustdesk/rustdesk/releases/download/1.3.7/rustdesk-1.3.7-x86_64.msi',
+      'https://github.com/rustdesk/rustdesk/releases/download/1.2.6/rustdesk-1.2.6-x86_64.msi',
       'https://github.com/rustdesk/rustdesk/releases/download/1.2.6/rustdesk-1.2.6-x86_64.msi'
     )
     $downloaded = $false
